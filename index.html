@@ -3,60 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adnan Yousuf — Data &amp; Analytics</title>
-<meta name="description" content="I'm Adnan, an analytics engineer in Hyderabad. My work at Deloitte and personal projects in insurance, investments and search.">
-<link rel="icon" href="ay.svg">
-<link rel="stylesheet" href="style.css">
+<title>Adnan Yousuf</title>
+<meta name="description" content="Adnan Yousuf, analytics engineer in Hyderabad. A little about me and a few things I've built.">
+<link rel="stylesheet" href="style.css?v=2">
+<base target="_blank">
 </head>
 <body id="top">
-<header><a href="#top" aria-label="Adnan Yousuf, home"><img width="59" height="46" src="ay.svg" alt=""></a>
-<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <main>
-<div class="intro">
-<div>
-<h1>Adnan <em>Yousuf</em></h1>
-<p>I’m an analytics engineer based in Hyderabad, India. I work with financial data at Deloitte.</p>
-<p>I like figuring out why two reports disagree. Sometimes it’s a missing transaction. Sometimes both totals match and the numbers underneath tell a different story.</p>
-<div class="links"><a href="Adnan-Yousuf.pdf" target="_blank" rel="noopener">Resume</a><a href="https://www.linkedin.com/in/adnan-yousuf-632bb817a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/yousufadnan52" target="_blank" rel="noopener">GitHub</a></div>
-</div>
-<figure><img src="hyderabad.svg" alt="Ink drawing of Charminar in Hyderabad"><figcaption>Charminar, Hyderabad</figcaption></figure>
-</div>
-<section id="experience">
-<h2>Experience</h2>
-<div>
-<article><div class="line"><h3>Deloitte USI</h3><span>Sep 2024 – Present</span></div>
-<p class="role">Senior Assistant, Data and Analytics</p>
-<p>I work with investment and insurance teams to bring records from different financial systems together. I use SQL and PySpark in Azure Databricks to check transactions, Python to automate recurring work, and Tableau and Power BI to build reports.</p>
+<h1>Adnan Yousuf</h1>
+<p>I’m an analytics engineer in Hyderabad. I work at Deloitte, mostly with investment and insurance data.</p>
+<p>I like figuring out why two reports disagree. Sometimes the trickier case is when the totals match. I built a small example of that in <a target="_self" href="#ortis">Ortis&nbsp;Tegra</a> below.</p>
+<p>I graduated from KIIT in Bhubaneswar in 2024 with a degree in information technology. While I was there, I interned at HighRadius, looking at how payments get matched to invoices.</p>
+<p class="links"><a href="Adnan-Yousuf.pdf?v=2">Resume</a> <a href="https://github.com/yousufadnan52">GitHub</a> <a href="https://www.linkedin.com/in/adnan-yousuf-632bb817a/">LinkedIn</a> <a target="_self" href="mailto:yousufadnan52@gmail.com">Email me</a></p>
 <details><summary>More about my work</summary>
-<p>I joined as an Assistant and moved into my current role in June 2026. I work with teams from the first conversation about a report through to delivery.</p>
-<p>One part of my work involves moving journal entry tests from R, SAS and VBA into Python. Another involves preparing data for separate dashboards on claims, premiums and policies in force.</p></details>
+<p>I joined Deloitte USI as an Assistant in September 2024 and became a Senior Assistant in June 2026. I work with the people who use a report, from our first conversation about what they need to checking the final numbers together.</p>
+<p>I use SQL and PySpark in Azure Databricks to bring together transactions from systems like SAP, Workday and NetSuite. I’ve moved recurring journal entry checks from R, SAS and VBA into Python and built Tableau and Power BI dashboards for tracking investments and expenses.</p>
+<p>Before that, I was a Data Analyst Intern at HighRadius in Bhubaneswar from May to November 2023.</p></details>
+<section>
+<h2>A few things I’ve built</h2>
+<article>
+<p><a href="https://yousufadnan52.github.io/Insurance-Three-Way-Reconciliation-Dashboard/">Insurance reconciliation</a> came out of working on three separate dashboards for policies, premiums and claims. I wanted to see what I’d find if I put them together. I simulated 25,000 policies and used Python, SQL and dbt to flag things like a claim for an event outside the policy period.</p>
+<div class="options"><details><summary>Trace an invoice</summary><p>Start with an overdue balance and follow it back to the invoice and payments. I run seven dbt checks to make sure the totals still agree with the original records.</p><p>Built with Python, SQL, DuckDB and dbt.</p></details><a href="https://github.com/yousufadnan52/Insurance-Three-Way-Reconciliation-Dashboard" aria-label="Source code for Insurance-Three-Way-Reconciliation-Dashboard">Source code</a></div>
 </article>
-<article><div class="line"><h3>HighRadius</h3><span>May – Nov 2023</span></div>
-<p class="role">Data Analyst Intern</p>
-<p>I used Python and pandas to trace how payments moved through accounting systems and where matching them to invoices slowed down.</p></article>
-</div></section>
-<section id="projects"><h2>Personal projects</h2>
-<div>
-<article><h3>Insurance reconciliation</h3>
-<p>At work, I looked at policies, premiums and claims in separate reports. I wanted to see what I could catch by looking at all three together.</p>
-<p>I used 25,000 simulated policies to find missing invoices, duplicate entries and claims outside the coverage period. You can follow an exception down to the individual record.</p>
-<small>Python · SQL · DuckDB · dbt</small>
-<div class="links"><a target="_blank" rel="noopener" href="https://yousufadnan52.github.io/Insurance-Three-Way-Reconciliation-Dashboard/">Dashboard</a><a target="_blank" rel="noopener" href="https://github.com/yousufadnan52/Insurance-Three-Way-Reconciliation-Dashboard">Source code</a></div></article>
-<article><h3>Ortis Tegra</h3>
-<p>Two statements show €1,000. One is missing a €100 share purchase and still counts that money as cash. I built a portfolio dashboard where you can replay the purchase and see both differences disappear.</p>
-<p>It combines ten simulated investments with historical exchange rates from the Federal Reserve.</p>
-<small>Python · SQL · DuckDB · FRED</small>
-<div class="links"><a target="_blank" rel="noopener" href="https://yousufadnan52.github.io/ortis-tegra/">Dashboard</a><a target="_blank" rel="noopener" href="https://github.com/yousufadnan52/ortis-tegra">Source code</a></div></article>
-<article><h3>Insurance search</h3>
-<p>Our team built a search tool for insurance content at Bajaj HackRX. When I revisited the data, I found that 335 of 341 pages had multiple sections. Several search results could take someone to the same page.</p>
-<small>Python · SQL · Sentence Transformers · FAISS</small>
-<div class="links"><a target="_blank" rel="noopener" href="https://yousufadnan52.github.io/insurance-search-analytics/">Explore the data</a><a target="_blank" rel="noopener" href="https://github.com/yousufadnan52/insurance-search-analytics">Source code</a></div></article>
-</div></section>
-<section><h2>Background</h2><div>
-<p>I studied Information Technology at KIIT in Bhubaneswar and graduated in 2024.</p>
-<p>At Deloitte, I’ve received the Spot and High Five awards.</p>
-<div class="links"><a target="_blank" rel="noopener" href="https://www.credly.com/badges/e34568f0-bb54-434b-92af-f8a932f916b6">Claude Certified Associate</a><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1OTDrZfhvTHuKPjeVCScrUtViXn6X3Plg/view">Bajaj HackRX finalist</a></div>
-</div></section>
+<article id="ortis">
+<p>In <a href="https://yousufadnan52.github.io/ortis-tegra/">Ortis Tegra</a>, two statements agree down to the last euro. One is missing a share purchase and still shows the €100 as cash. You can put the trade back in and watch the individual balances change while the total stays put.</p>
+<div class="options"><details><summary>Replay the purchase</summary><p>Open Reconciliation and replay the missing purchase. The portfolio uses ten simulated investments and 250 historical exchange rates from the Federal Reserve.</p><p>Built with Python, SQL and DuckDB.</p></details><a href="https://github.com/yousufadnan52/ortis-tegra" aria-label="Source code for ortis-tegra">Source code</a></div>
+</article>
+<article>
+<p><a href="https://yousufadnan52.github.io/insurance-search-analytics/">Insurance search</a> started as a team project at Bajaj HackRX. When I went back through the data, I noticed that 335 of the 341 pages had multiple sections. That meant five apparently different search results could all lead to the same page.</p>
+<div class="options"><details><summary>Check a URL</summary><p>Search by URL to see how many sections belong to a page. The dashboard uses a keyword filter. The original semantic search model is in the team notebook.</p><p>Built with Python, SQL, Sentence Transformers and FAISS.</p></details><a href="https://github.com/yousufadnan52/insurance-search-analytics" aria-label="Source code for insurance-search-analytics">Source code</a></div>
+</article>
+</section>
+<details><summary>Certifications and awards</summary>
+<p>I received the Spot and High Five awards at Deloitte. I’m a <a href="https://www.credly.com/badges/e34568f0-bb54-434b-92af-f8a932f916b6">Claude Certified Associate</a>, and our insurance search team reached the <a href="https://drive.google.com/file/d/1OTDrZfhvTHuKPjeVCScrUtViXn6X3Plg/view">Bajaj HackRX 3.0 finals</a>.</p>
+</details>
+<footer aria-label="Sketches of places in India">
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Charminar"><title>Charminar</title><path d="M8 67L89 66M16 70L58 69M30 65V34H70V66M30 45H69M29 32H70M35 66V58Q35 50 50 46Q65 50 65 58V66M39 66V59Q39 53 50 49Q60 53 61 59V66M16 15q3 0 4 3q1 -4 5 -4"/><path transform="translate(28 0)" d="M-6 66L-4 22Q-9 17 0 12Q9 17 4 22L6 66M0 12V6M-3 11H3M-5 22H5M-6 26H6L4 29H-4ZM-6 35H6L4 38H-4ZM-7 47H7L5 50H-5ZM2 28L3 65M-2 36L-3 66"/><path transform="translate(72 0)" d="M-6 66L-4 22Q-9 17 0 12Q9 17 4 22L6 66M0 12V6M-3 11H3M-5 22H5M-6 26H6L4 29H-4ZM-6 35H6L4 38H-4ZM-7 47H7L5 50H-5ZM2 28L3 65M-2 36L-3 66"/><path d="M35 43v-5q2 -5 4 0v5Z"/><path d="M42 43v-5q2 -5 4 0v5Z"/><path d="M49 43v-5q2 -5 4 0v5Z"/><path d="M56 43v-5q2 -5 4 0v5Z"/><path d="M63 43v-5q2 -5 4 0v5Z"/></svg><figcaption>Hyderabad</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Vidhana Soudha"><title>Vidhana Soudha</title><path d="M3 67L96 66M8 65V39H34V31H66V39H92V65M4 42H96M5 45H95M33 36H67M39 30Q38 21 50 16Q62 21 61 30M50 16V7L56 9L50 11M45 30Q44 21 50 16M55 30Q56 21 50 16M17 38Q10 31 20 26Q29 31 23 38M20 26v-5M77 38Q71 31 80 26Q90 31 83 38M80 26v-5M7 55H30M70 55H93M29 64H71M33 61H67M36 58H64M12 70L77 69"/><path d="M11 46v18m2 0V46"/><path d="M17 46v18m2 0V46"/><path d="M23 46v18m2 0V46"/><path d="M29 46v18m2 0V46"/><path d="M35 46v12m2 0V46"/><path d="M41 46v12m2 0V46"/><path d="M47 46v12m2 0V46"/><path d="M53 46v12m2 0V46"/><path d="M59 46v12m2 0V46"/><path d="M65 46v12m2 0V46"/><path d="M71 46v18m2 0V46"/><path d="M77 46v18m2 0V46"/><path d="M83 46v18m2 0V46"/><path d="M89 46v18m2 0V46"/></svg><figcaption>Bengaluru</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="India Gate"><title>India Gate</title><path d="M8 67L91 66M17 70L67 69M24 65L27 30H73L76 66M22 30V26H78V30H73M28 26V19H72V26M32 19V15H68V19M41 15Q38 9 50 10Q62 9 59 15M24 33H76M37 66V49C38 30 62 30 63 49V66M41 66V49C41 35 59 35 59 49V66M21 65V60H38M63 60H79V65M30 36L29 58M34 36L33 58M67 36L68 58M70 36L71 58M38 22H62M53 53L58 48M53 57L58 52M53 61L58 56M53 65L58 60"/></svg><figcaption>Delhi</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Chambal cable-stayed bridge"><title>Chambal cable-stayed bridge</title><path d="M2 48L98 46M3 51L98 49M27 64L30 15H32L34 46M66 47L68 19H70L73 62M32 52V63M68 51V64M11 59L23 58M36 63L55 62M61 66H85M6 67L40 66M82 57H96M32 70L63 69M46 13q4 0 5 3q2 -4 7 -4"/><path stroke-width=".85" d="M31 16L4 47M31 16L52 47M69 20L49 47M69 20L96 46"/><path stroke-width=".85" d="M31 21L9 47M31 21L48 47M69 24L53 47M69 24L91 46"/><path stroke-width=".85" d="M31 26L14 47M31 26L44 47M69 28L57 47M69 28L86 46"/><path stroke-width=".85" d="M31 31L19 47M31 31L40 47M69 32L61 47M69 32L81 46"/><path stroke-width=".85" d="M31 36L24 47M31 36L36 47M69 36L65 47M69 36L76 46"/></svg><figcaption>Kota</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Mahabodhi Temple, Bodh Gaya"><title>Mahabodhi Temple, Bodh Gaya</title><path d="M7 67L93 66M18 70H63M33 65L42 19H58L67 65M40 19H60M43 16H57Q56 12 50 11Q44 12 43 16M50 11V4M47 8H53M40 65L45 21M60 65L55 21M44 66V56Q50 45 56 56V65M42 51H58M47 65V57Q50 52 53 57V65"/><path d="M42 23h16m-4 2h-8"/><path d="M41 27h18m-4 2h-10"/><path d="M40 31h20m-4 2h-12"/><path d="M39 35h22m-4 2h-14"/><path d="M38 39h24m-4 2h-16"/><path d="M37 43h26m-4 2h-18"/><path d="M36 47h28m-4 2h-20"/><path d="M18 66l6 -26h3l6 26M25 40v-6M21 49h9M20 53h11M19 58h13"/><path d="M67 66l6 -26h3l6 26M74 40v-6M70 49h9M69 53h11M68 58h13"/></svg><figcaption>Bihar</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Lingaraj Temple"><title>Lingaraj Temple</title><path d="M7 67L94 66M22 70H75M18 65Q17 27 34 19H45Q61 27 61 65M23 65Q22 29 36 19M29 65Q28 29 38 19M51 46Q51 26 42 19M34 64Q34 30 39 20M31 18Q29 13 40 13Q51 13 48 18ZM40 13V4L51 7L40 9M43 66V57L61 40L79 57V66M61 40V33M56 40H66M40 57H82M44 54H78M47 51H75M50 48H72M54 45H68M56 66V59H66V65M82 65V55L88 45L94 55V65M81 56H95"/><path d="M30 24H44"/><path d="M28 28H44"/><path d="M26 32H44"/><path d="M24 36H44"/><path d="M22 40H44"/><path d="M20 44H44"/><path d="M20 48H44"/><path d="M20 52H44"/><path d="M20 56H44"/><path d="M20 60H44"/></svg><figcaption>Bhubaneswar</figcaption></figure>
+<figure><svg viewBox="0 0 100 74" role="img" aria-label="Sun Temple wheel, Odisha"><title>Sun Temple wheel, Odisha</title><path d="M10 67L91 66M27 70L63 69"/><circle cx="50" cy="37" r="5"/><circle cx="50" cy="37" r="8"/><circle cx="50" cy="37" r="25"/><circle cx="50" cy="37" r="28"/><circle cx="50" cy="37" r="30"/><g transform="translate(50 37) rotate(0)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(45)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(90)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(135)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(180)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(225)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(270)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g><g transform="translate(50 37) rotate(315)"><path d="M0 -8L-2 -16L0 -25L2 -16ZM3 -8L10 -23"/><circle cy="-16" r="3"/></g></svg><figcaption>Konark</figcaption></figure>
+</footer>
+<div class="end"><a target="_self" href="mailto:yousufadnan52@gmail.com">yousufadnan52@gmail.com</a><a target="_self" href="#top">Back to top</a></div>
 </main>
-<footer id="contact"><h2>Contact</h2><div class="line"><a href="mailto:yousufadnan52@gmail.com">yousufadnan52@gmail.com</a><a href="#top">Back to top</a></div></footer>
 </body></html>
