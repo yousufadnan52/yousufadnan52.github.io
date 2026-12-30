@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 102" fill="none" stroke="#464945" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke-width=".85"/></pattern>
+<filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence baseFrequency=".06" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#ink)"><path d="M22 18q5 0 7 4q2 -5 7 -5m3 -6q3 0 5 3l5 -4" fill="none" stroke-width="1.35"/>
+<path d="M58 83Q60 34 97 26Q135 36 138 83Z" fill="#efe4cf" stroke-width="1.6"/>
+<path d="M106 31Q133 42 138 84H107Q121 60 106 31" fill="url(#h)" stroke-width="0"/>
+<path d="M61 62Q109 56 111 33M67 51Q96 47 100 29M63 57Q108 51 104 29M76 61L76 56M85 59v-6M93 56l-1 -6M101 51l-2 -5M107 44l-3 -4M92 26V21H103V26ZM90 22H105M120 82V69q4 -5 8 0v13" fill="none" stroke-width="1.2"/>
+<g transform="translate(139 85) scale(0.76)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><g transform="translate(22 86) scale(1.23)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><path d="M27 64L45 43L63 64V86H27Z" fill="#faf5e9" stroke-width="1.6"/>
+<path d="M63 64H94V86H63Z" fill="#efe4cf" stroke-width="1.6"/>
+<path d="M22 66L45 41H78L98 65H62L45 46L27 66Z" fill="#ce9678" stroke-width="1.6"/>
+<path d="M50 43l14 20M58 43l14 20M67 43l14 20M76 43l15 20" fill="none" stroke-width="0.85"/>
+<path d="M40 67h10v19h-10Z" fill="url(#h)" stroke-width="1.25"/>
+<path d="M72 71h12v9h-12Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M78 71v9M37 85h16" fill="none" stroke-width="1.6"/>
+<path d="M8 87Q50 85 151 87M25 91l39 -1m23 1l44 -1m-77 4l36 -1" fill="none" stroke-width="1"/>
+</g></svg>

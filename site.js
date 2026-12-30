@@ -1,13 +1,39 @@
 const one = s => document.querySelector(s)
-const clock = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'})
+const clock = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata', hour:'2-digit',minute:'2-digit',hour12:true})
+
+// Approximate apparent sunrise and sunset for Hyderabad. No network or device location.
+function isDaylight(now) {
+  const rad = Math.PI / 180
+  const lat = 17.385 * rad, longitude = 78.487
+  const local = new Date(now.getTime() + 330 * 60000)
+  const year = local.getUTCFullYear()
+  const jan1 = Date.UTC(year, 0, 1)
+  const minutes = local.getUTCHours()*60 + local.getUTCMinutes() + local.getUTCSeconds()/60
+  const day = Math.floor((local.getTime()-jan1)/86400000)
+  // NOAA fractional year, equation of time and solar declination.
+  const g = 2*Math.PI*(day + minutes/1440 - .5)/((Date.UTC(year+1,0,1)-jan1)/86400000)
+  const {cos, sin} = Math
+  const eq = 229.18*(.000075+.001868*cos(g)-.032077*sin(g)-.014615*cos(2*g)-.040849*sin(2*g))
+  const dec = .006918-.399912*cos(g)+.070257*sin(g)-.006758*cos(2*g)+.000907*sin(2*g)-.002697*cos(3*g)+.00148*sin(3*g)
+  const angle = rad*((minutes + eq + 4*longitude - 330)/4 - 180)
+  return sin(lat)*sin(dec)+cos(lat)*cos(dec)*cos(angle) >= sin(-.833*rad)
+}
 function tick(){
   const now = new Date()
-  one('time').textContent = clock.format(now)
-  one('time').dateTime = now.toISOString()
+  const night = !isDaylight(now)
+  const time = one('time')
+  time.textContent = clock.format(now)+' IST'
+  time.dateTime = now.toISOString()
+  document.documentElement.classList.toggle('night',night)
+  const icon = night ? 'moon.svg' : 'sun.svg?v=4'
+  if(one('.local img').getAttribute('src')!==icon){
+    one('.local img').src=icon
+    one('link[rel=icon]').href=icon
+  }
 }
 tick()
 setInterval(tick,10000)
-
+document.addEventListener('visibilitychange',tick)
 const screens = document.querySelectorAll('.screen')
 let screenIndex = 0
 one('#monitor').onclick = () => {
@@ -30,7 +56,7 @@ function demo(selector,label,update){
 }
 demo('.invoice','Reset incident date', active => {
   one('#when').textContent = active ? '29 Dec 2025' : '5 Jan 2026'
-  one('.invoice .readout').textContent = active ? 'Within coverage dates' : 'Outside coverage'
+  one('.invoice .readout').textContent = active ? 'Within coverage dates' : 'Outside coverage dates'
 })
 demo('.trade','Undo the purchase', active => {
   one('#internal').classList.toggle('matched',active)

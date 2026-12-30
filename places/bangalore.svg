@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 102" fill="none" stroke="#464945" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke-width=".85"/></pattern>
+<filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence baseFrequency=".06" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#ink)"><path d="M27 85V35L127 33V87Z" fill="#efe4cf" stroke-width="1.6"/>
+<path d="M39 39h77v16h-77Z" fill="#faf5e9" stroke-width="1.25"/>
+<text x="77" y="51" font-family="sans-serif" font-size="9" letter-spacing=".3" fill="#4e5947" text-anchor="middle" stroke="none">INDIRANAGAR</text><path d="M36 64h24v21h-24Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M64 64h21v22h-21Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M90 64h22v21h-22Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M29 54H119L125 64H26Z" fill="#faf5e9" stroke-width="1.6"/>
+<path d="M32 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M46 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M60 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M74 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M88 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M102 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M116 54h7l3 11q-4 6 -10 0Z" fill="#ce9678" stroke-width="1"/>
+<path d="M48 68V84M75 66v20M100 68v17M72 75v3m6 -3v3M26 35Q81 29 125 33" fill="none" stroke-width="1.6"/>
+<g transform="translate(14 86) scale(1.31)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><g transform="translate(143 86) scale(1.35)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><path d="M28 78H52M39 78V86M15 71L19 81H28V86M59 72L56 81H49V86" fill="none" stroke-width="1.6"/>
+<circle cx="109" cy="81" r="7.2" fill="#f6f1dc"/><circle cx="132" cy="81" r="7.2" fill="#f6f1dc"/><path d="M109 81l10 -10l6 10H109M125 81l3 -10H117M132 81l-5 -14l-4 -1M119 71l-1 -4h-5" fill="none" stroke-width="1.5"/>
+<path d="M8 87Q50 85 151 87M25 91l39 -1m23 1l44 -1m-77 4l36 -1" fill="none" stroke-width="1"/>
+</g></svg>

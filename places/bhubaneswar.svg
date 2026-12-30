@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 102" fill="none" stroke="#464945" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke-width=".85"/></pattern>
+<filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence baseFrequency=".06" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#ink)"><path d="M21 15q5 0 7 4q2 -5 7 -5m3 -6q3 0 5 3l5 -4" fill="none" stroke-width="1.35"/>
+<path d="M89 84L97 47L106 40L113 29L118 23L127 24Q143 37 141 85Z" fill="#dbbe86" stroke-width="1.6"/>
+<path d="M106 71Q109 31 119 24M113 68L121 24M121 60L124 24M132 55L127 25M116 23v-5H130v5ZM122 17V8l10 3l-9 2M87 82L88 60L102 46L117 61V85M85 62H119M89 58H115M93 54H110M100 85V70Q105 61 110 70V85" fill="none" stroke-width="1.6"/>
+<path d="M12 85V45L89 42V86Z" fill="#efe4cf" stroke-width="1.6"/>
+<path d="M17 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M27 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M37 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M47 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M57 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M67 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M77 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M87 48h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M17 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M27 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M37 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M47 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M57 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M67 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M77 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M87 62h6v9h-6Z" fill="#a2b9be" stroke-width="1.25"/>
+<path d="M10 46L92 43V39L10 42ZM10 60L91 58M11 75L90 73" fill="#faf5e9" stroke-width="1.6"/>
+<path d="M31 86V36L54 29L74 36V86Z" fill="#faf5e9" stroke-width="1.6"/>
+<path d="M38 86V60Q52 46 67 60V86M44 86V62H63V86M37 52H68M56 62v24" fill="#a2b9be" stroke-width="1.6"/>
+<text x="52" y="47" font-family="sans-serif" font-size="12" font-weight="bold" fill="#3b614f" text-anchor="middle" stroke="none">KIIT</text><g transform="translate(13 85) scale(0.81)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><g transform="translate(83 85) scale(0.92)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><g transform="translate(143 85) scale(0.72)"><path d="M-4 -9C-15 -4 -22 -17 -14 -24Q-17 -36 -6 -35Q1 -47 10 -35Q20 -34 16 -24C26 -17 15 -5 6 -10Q0 -5 -4 -9" fill="#9aaa8e" stroke-width="1.85"/>
+<path d="M-15 -24Q-2 -7 18 -21Q10 -4 -13 -12Z" fill="url(#h)" stroke-width="0"/>
+<path d="M-2 1L0 -28M0 -16L-9 -24M0 -13L9 -21M-11 -30l4 -2" fill="none" stroke-width="1.6"/>
+</g><path d="M8 87Q50 85 151 87M25 91l39 -1m23 1l44 -1m-77 4l36 -1" fill="none" stroke-width="1"/>
+</g></svg>
