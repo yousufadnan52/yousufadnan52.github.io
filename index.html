@@ -4,11 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adnan Yousuf — Data &amp; Analytics</title>
-<meta name="description" content="I’m Adnan, an analytics engineer based in Hyderabad. A little about my work at Deloitte and a few projects in insurance, investments and search.">
+<meta name="description" content="Adnan Yousuf, analytics engineer at Deloitte in Hyderabad. Explore interactive projects in financial reconciliation, portfolio analytics and insurance search.">
+<link rel="canonical" href="https://yousufadnan52.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yousufadnan52.github.io/">
+<meta property="og:title" content="Adnan Yousuf — Data &amp; Analytics">
+<meta property="og:description" content="Financial reconciliation, SQL and Python workflows, and interactive dashboards. Try three small examples.">
+<meta property="og:image" content="https://yousufadnan52.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adnan Yousuf, analytics engineer, beside an illustrated desktop computer showing a line chart.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adnan Yousuf — Data &amp; Analytics">
+<meta name="twitter:description" content="Financial reconciliation, SQL and Python workflows, and interactive dashboards.">
+<meta name="twitter:image" content="https://yousufadnan52.github.io/preview.png">
 <link rel="icon" href="sun.svg?v=4">
 <link rel="preload" href="fonts/newsreader500.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/newsreader500i.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script src="site.js?v=4" defer></script>
 <base target="_blank">
 </head>
@@ -21,9 +34,9 @@
 <div class="intro">
 <div class="bio">
 <h1>Adnan <em>Yousuf</em></h1>
-<p>I’m an analytics engineer at <strong>Deloitte</strong> in Hyderabad. I work with investment and insurance data.</p>
+<p>I’m an analytics engineer at <strong>Deloitte</strong> in Hyderabad. I use SQL and Python to reconcile financial records and build dashboards for investment and insurance teams.</p>
 <p>I like figuring out why two reports disagree. In one of my projects, <a href="#portfolio" target="_self">a €100 trade goes missing</a> and the totals still match.</p>
-<div class="links"><a href="Adnan-Yousuf.pdf?v=2">Resume</a><a href="https://www.linkedin.com/in/adnan-yousuf-632bb817a/">LinkedIn</a><a href="https://github.com/yousufadnan52">GitHub</a><a href="mailto:yousufadnan52@gmail.com" target="_self">Email</a></div>
+<div class="links"><a class="resume" href="Adnan-Yousuf.pdf?v=2">Resume</a><a href="https://www.linkedin.com/in/adnan-yousuf-632bb817a/">LinkedIn</a><a href="https://github.com/yousufadnan52">GitHub</a><a href="mailto:yousufadnan52@gmail.com" target="_self">Email</a></div>
 </div>
 <div class="drawing">
 <button id="monitor" type="button" aria-label="Change the computer screen"><svg class="desk" viewBox="0 0 560 400" fill="none" stroke="#343536" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
@@ -182,31 +195,35 @@
 <path d="M99 137l-6 10m-3 -9l11 7m326 -65l8 -8m-9 0l9 8M144 38l-7 -17m-9 26l-18 -10m52 -6l2 -16" stroke-width="2.4"/>
 </g></svg>
 
-<span class="hint">try the screen<svg aria-hidden="true" viewBox="0 0 64 44"><path d="M2 40Q43 38 54 5M39 13L55 4L60 21"/></svg></span>
+<span class="hint"><span>Tap to switch screens</span><svg aria-hidden="true" viewBox="0 0 64 44"><path d="M2 40Q43 38 54 5M39 13L55 4L60 21"/></svg></span>
 </button><span class="sr" id="screen-name" role="status"></span>
 </div>
 </div>
 <section id="experience" class="split">
 <div class="aside"><h2>Experience</h2><img class="notebook" src="notebook.svg" alt="" width="204" height="150"></div>
 <div class="jobs">
-<details open><summary><span class="job"><strong>Deloitte USI</strong><span>Senior Assistant, Data and Analytics</span></span><span class="period">Sep 2024 – Present</span><i></i></summary>
-<p>I work with investment and insurance teams, from the first conversation about what they need in a report to checking the numbers together before it goes out.</p>
-<p>I use SQL and PySpark in Azure Databricks to bring together transactions from systems like SAP, Workday and NetSuite. I’ve moved journal entry checks from R, SAS and VBA into Python, and built Tableau and Power BI dashboards for tracking investments and expenses.</p>
-<p class="note">I joined as an Assistant and moved into my current role in June 2026.</p>
-</details>
-<details><summary><span class="job"><strong>HighRadius</strong><span>Data Analyst Intern</span></span><span class="period">May – Nov 2023</span><i></i></summary>
-<p>I used Python and pandas to trace payments through accounting systems and find out why some took longer to match to invoices.</p></details>
+<details open><summary><span class="job"><strong>Deloitte USI</strong>
+<span>Senior Assistant, Data and Analytics <span class="period">Jun 2026 – Present</span></span>
+<span>Assistant, Data and Analytics <span class="period">Sep 2024 – May 2026</span></span></span><i></i></summary>
+<ul>
+<li><strong>Data integration.</strong> I use SQL and PySpark in Azure Databricks to combine transactions from six ERP systems, including SAP, NetSuite and Workday.</li>
+<li><strong>Automation.</strong> I moved recurring journal entry checks from R, SAS and VBA into Python.</li>
+<li><strong>Reporting.</strong> My Tableau and Power BI dashboards for tracking investments and expenses reduced manual reporting work by 75–80%.</li>
+</ul></details>
+<details open><summary><span class="job"><strong>HighRadius</strong><span>Data Analyst Intern <span class="period">May – Nov 2023</span></span></span><i></i></summary>
+<p>I used Python and pandas to trace payments across accounting systems. That helped the team pinpoint delays in matching payments to invoices and reduce manual reconciliation.</p></details>
 </div>
 </section>
 <section id="projects">
 <h2>Personal projects</h2>
 <article>
 <div><h3>Insurance Three-Way Reconciliation</h3>
+<div class="tags"><span>Python</span><span>SQL</span><span>DuckDB</span><span>dbt</span></div>
 <p>At work, I saw policies, premiums and claims in separate dashboards. I wanted to know what I could catch by looking at all three together.</p>
-<p>I simulated 25,000 policies and used Python, SQL and DuckDB to flag missing invoices, duplicate entries and claims outside the coverage period. Seven dbt checks verify the matches and totals.</p>
+<p>I matched 25,000 simulated policies to invoices and claims, then ran seven dbt checks on the results. A reviewer can trace a flagged claim back to the policy dates before approving payment.</p>
 <div class="links"><a href="https://yousufadnan52.github.io/Insurance-Three-Way-Reconciliation-Dashboard/">Open dashboard</a><a href="https://github.com/yousufadnan52/Insurance-Three-Way-Reconciliation-Dashboard">Source code</a></div></div>
 <div class="demo invoice">
-<span class="hand">Was the policy in force?</span>
+<span class="try">Try it</span><span class="hand">Was the policy in force?</span>
 <div class="dates"><span>Policy dates</span><b>1 Jan – 31 Dec 2025</b></div>
 <div class="dates"><span>Incident date</span><b id="when">5 Jan 2026</b></div>
 <div class="readout" role="status">Outside coverage dates</div>
@@ -215,11 +232,12 @@
 </article>
 <article id="portfolio">
 <div><h3>Investment Portfolio Analytics and Reconciliation</h3>
+<div class="tags"><span>Python</span><span>SQL</span><span>DuckDB</span><span>FRED</span></div>
 <p>The bank shows a purchase of two shares at €50 each. The portfolio still shows €100 in cash instead. Both statements add up to €1,000.</p>
-<p>I built a dashboard that checks the shares and cash separately. It combines ten simulated investments with 250 historical exchange rates from the Federal Reserve using Python and DuckDB SQL.</p>
+<p>I used 250 Federal Reserve exchange rates to compare ten simulated investments in dollars. Checking cash and shares separately catches trades that a balance check would miss.</p>
 <div class="links"><a href="https://yousufadnan52.github.io/ortis-tegra/">Open dashboard</a><a href="https://github.com/yousufadnan52/ortis-tegra">Source code</a></div></div>
 <div class="demo trade">
-<span class="hand">What changes after a trade?</span>
+<span class="try">Try it</span><span class="hand">What changes after a trade?</span>
 <div class="bar"><span>Bank</span><div><b>€600</b><b>€400</b></div></div>
 <div class="bar" id="internal"><span>Portfolio</span><div><b>€500</b><b>€500</b></div></div>
 <div class="legend"><span>Shares</span><span>Cash</span></div>
@@ -228,11 +246,12 @@
 </article>
 <article>
 <div><h3>Insurance Search and Content Analysis</h3>
+<div class="tags"><span>Python</span><span>SQL</span><span>Sentence Transformers</span><span>FAISS</span></div>
 <p>After Bajaj HackRX, I took another look at our search results. Could someone open five different results and keep landing on the same page?</p>
-<p>I used Python and SQL to check 2,652 sections. Of the 341 pages, 335 had more than one section. You can explore them by heading or URL. Our original search model used Sentence Transformers and FAISS.</p>
+<p>I checked 2,652 sections and found that 335 of 341 pages had multiple sections. Grouping results by URL lets readers see distinct pages without opening the same link twice.</p>
 <div class="links"><a href="https://yousufadnan52.github.io/insurance-search-analytics/">Open dashboard</a><a href="https://github.com/yousufadnan52/insurance-search-analytics">Source code</a></div></div>
 <div class="demo search">
-<span class="hand">How many unique pages?</span>
+<span class="try">Try it</span><span class="hand">How many unique pages?</span>
 <ul><li>Travel cover</li><li>Travel cover</li><li>Health plan</li><li>Travel cover</li><li>Health plan</li></ul>
 <div class="readout" role="status">5 sections across 2 pages</div>
 <button type="button">Group by page</button>
@@ -243,9 +262,10 @@
 <h2>About me</h2>
 <div><p>I graduated from KIIT in Bhubaneswar in 2024 with a degree in information technology. In between programming assignments, I built small websites and worked on an insurance search tool with my team.</p>
 <p>We wanted someone searching for “cover while studying abroad” to find the right information even if the policy used different words. That idea took us to the <a href="https://drive.google.com/file/d/1OTDrZfhvTHuKPjeVCScrUtViXn6X3Plg/view">Bajaj HackRX 3.0 finals</a>.</p>
-<p>I’ve received the Spot and High Five awards at Deloitte. I’m also a <a href="https://www.credly.com/badges/e34568f0-bb54-434b-92af-f8a932f916b6">Claude Certified Associate</a>.</p>
+<p>I’ve received the Spot and High Five awards at Deloitte. I’m also a <a href="https://www.credly.com/badges/e34568f0-bb54-434b-92af-f8a932f916b6">Claude Certified Associate</a> (AI workflows and prompting).</p>
 <p>Outside work, I like making little things for the web. The computer at the top of this page has a couple of surprises if you tap the screen.</p></div>
 </section>
+<p class="journey">Places along the way</p>
 <div class="places" role="group" aria-label="Places along the way">
 <svg class="route" aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none"><path d="M75 24Q166 5 251 30T416 30T586 32T750 29T924 25"/></svg>
 <button type="button" data-name="Home and Golghar" aria-label="Bihar, Home and Golghar" aria-pressed="false"><img src="places/bihar.svg" width="132" height="84" alt=""><span>Bihar</span></button>
@@ -261,6 +281,7 @@
 <h2>Get in touch</h2>
 <div class="email"><a href="mailto:yousufadnan52@gmail.com" target="_self">yousufadnan52@gmail.com</a>
 <button id="copy" type="button" aria-label="Copy email address"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4Q15 2 13 2H5Q3 2 3 4V13Q3 15 5 15H6"/></svg></button><span role="status"></span></div>
+<div class="links"><a href="Adnan-Yousuf.pdf?v=2">Resume</a><a href="https://www.linkedin.com/in/adnan-yousuf-632bb817a/">LinkedIn</a><a href="https://github.com/yousufadnan52">GitHub</a></div>
 <a href="#top" target="_self">Back to top</a>
 </footer>
 </body>

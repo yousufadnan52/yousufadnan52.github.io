@@ -204,3 +204,44 @@ footer{gap:16px;flex-wrap:wrap}
  .aside h2{margin:0}
  .notebook{display:block;width:96px;margin:0 2% 0 0}
 }
+
+.bio .resume{background:#293c44;color:#fff;border-radius:5px;padding:10px 16px;border:none}
+.bio .resume:hover{background:#425965}
+.resume:after{filter:brightness(0) invert(1)}
+.hint{bottom:-8%;transform:none;align-items:center;font:500 14px dmsans,Arial,sans-serif}
+.hint span{background:#eef0eb;border:1px solid #cdd3cb;padding:8px 14px;border-radius:30px}
+.hint svg{width:37px;transform:translateY(-8px)}
+#monitor:hover .hint{transform:translateY(-2px)}
+.job{flex:1;gap:6px}
+.job>span{display:flex;gap:4px 16px;flex-wrap:wrap;justify-content:space-between}
+.job .period{font-size:14px;white-space:nowrap}
+.jobs ul{padding-left:19px;margin:18px 0 0;color:#404249}
+.jobs li+li{margin-top:9px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tags span{font-size:13px;background:#efeee7;color:#494f50;padding:3px 9px;border-radius:5px}
+.demo{border:1px solid #2029291c}
+.try{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.13em}
+.demo button,.demo button:hover{min-height:44px;margin:0;border:none;text-decoration:underline;text-underline-offset:4px;padding:0 6px}
+.bar b{line-height:36px;white-space:nowrap}
+.journey{text-align:center;font:italic 500 21px newsreader,Georgia,serif;margin-bottom:18px}
+.places button:after{position:absolute;content:"";right:-4px;top:39%;width:7px;height:7px;border-top:1.5px solid #88897c;border-right:1.5px solid #88897c;transform:rotate(45deg)}
+.places button:last-child:after{display:none}
+footer .links{margin:0;gap:15px}
+footer .links a{min-height:44px;border:0;text-decoration:underline;text-decoration-color:#b4b4ae}
+footer h2{font-size:30px}
+@media(max-width:1000px){footer h2{display:none}}
+@media(max-width:700px){
+ summary{display:flex;gap:8px}
+ .job>span{display:grid;gap:0}
+ .job .period{margin:0;font-size:13px}
+ .hint{bottom:-12%;right:2%;font-size:13px}
+ .hint span{padding:6px 12px}
+ .intro{padding-bottom:74px}
+ .places button:nth-of-type(3):after{display:none}
+ .places img{width:87%}
+ .bio .resume{padding:9px 12px}
+ .bar{grid-template-columns:63px minmax(0,1fr)}
+ footer{gap:20px}
+ footer .links{gap:12px}
+}
+@media(max-width:375px){.bio .resume{padding:8px}.bio .resume:after{display:none}.bar b{font-size:13px}}
